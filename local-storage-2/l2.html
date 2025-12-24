@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <div
+      id="cardContainer"
+      class="bg-teal-400 min-h-[300px] flex gap-10 justify-center items-center"
+    >
+      <div
+        class="bg-[#febf00] rounded-2xl w-[100px] h-[100px] flex flex-col justify-center items-center product"
+      >
+        <p class="productName">Mobile</p>
+        <p class="productPrice">21000</p>
+      </div>
+      <div
+        class="bg-[#febf00] rounded-2xl w-[100px] h-[100px] flex flex-col justify-center items-center product"
+      >
+        <p class="productName">Laptop</p>
+        <p class="productPrice">89000</p>
+      </div>
+      <div
+        class="bg-[#febf00] rounded-2xl w-[100px] h-[100px] flex flex-col justify-center items-center product"
+      >
+        <p class="productName">Watch</p>
+        <p class="productPrice">1000</p>
+      </div>
+    </div>
+
+    <div class="bg-slate-400 min-h-44 mt-9 p-10">
+      <div id="cartContainer"></div>
+    </div>
+
+    <script src="./l2.js"></script>
+  </body>
+</html>

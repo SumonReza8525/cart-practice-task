@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- DaisyUI CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div
+      id="productContainer"
+      class="bg-emerald-600 min-h-[400px] w-11/12 mx-auto my-10 flex justify-center items-center gap-4"
+    ></div>
+
+    <div
+      id="cartContainer"
+      class="border-5 border-[#febf00] h-[300px] overflow-y-auto w-11/12 mx-auto p-3 space-y-3"
+    ></div>
+    <div class="w-11/12 mx-auto my-10 rounded-2xl text-center bg-cyan-500 py-5">
+      <p>
+        Total : <span id="total" class="text-[#febf00] font-bold">0</span> TK
+      </p>
+    </div>
+    <script src="./local.js"></script>
+  </body>
+</html>
