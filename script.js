@@ -1,7 +1,10 @@
 const foodContainer = document.getElementById("foodContainer");
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 cart = Array.isArray(cart) ? cart : [];
+const tax = document.getElementById("tax");
+const afterTax = document.getElementById("afterTax");
 const totalEl = document.getElementById("total");
+let percent = 0.05;
 const loadFoods = async () => {
   try {
     const res = await fetch(
@@ -65,8 +68,14 @@ const displayCart = (cart) => {
   cartContainer.innerHTML = "";
   let totalPrice = 0;
 
+  let totalTax = 0;
+  let netPrice = 0;
+
   cart.forEach((item) => {
     totalPrice += parseInt(item.price) * item.quantity;
+    totalTax = (totalPrice * percent).toFixed(2);
+
+    netPrice = totalPrice + parseFloat(totalTax);
     cartContainer.innerHTML += `
   
   <div class="bg-gray-400 rounded-lg p-4 space-x-3 cart"> 
@@ -82,6 +91,8 @@ const displayCart = (cart) => {
   `;
   });
   totalEl.innerText = totalPrice;
+  tax.innerText = totalTax;
+  afterTax.innerText = netPrice;
 };
 
 document.getElementById("cartContainer").addEventListener("click", (e) => {
